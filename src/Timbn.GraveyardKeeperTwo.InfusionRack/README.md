@@ -6,7 +6,7 @@ Timbn Infusion Rack gives zombies tech points. Players distill Spirit Solutions 
 
 The mod has no Harmony patches. Everything goes through Core's builders, registered from `Plugin.OnAwake`.
 
-- `InfusionTech` adds the `timbn_infusion_rack` tech on the Anatomy tab after Body Places II. Every station and recipe names it in `UnlockedBy`.
+- `InfusionTech` names the game's `respec_potions` tech, and every station and recipe passes it to `UnlockedBy`. The mod adds no tech of its own.
 - `SpiritSolution` adds the red, green and blue solution items, copied from `embalm_white` for its look and stacking but not an embalm, so the embalming table never offers them. `GiveTo` pays a zombie through `DoTechPointsReward`.
 - `SpiritRecipes` adds one Distillation Cube recipe per organ that holds white skulls, based on the cube's fragrance. The organ list is hand written for 1.010 and needs a check after a game update.
 - `InfusionMachine` is the station (based on the kitchen oven with no fuel, `Limit(1)`) with two stand slots. Its three crafts need a solution and a Blue Crystal, and only start while a stand holds a zombie.

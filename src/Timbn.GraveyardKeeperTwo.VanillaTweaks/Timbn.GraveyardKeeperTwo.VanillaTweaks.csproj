@@ -3,7 +3,7 @@
   <PropertyGroup>
     <AssemblyName>Timbn.GraveyardKeeperTwo.VanillaTweaks</AssemblyName>
     <Product>Timbn Vanilla Tweaks</Product>
-    <Version>1.14.0</Version>
+    <Version>1.14.1</Version>
     <WorkshopItemId>3810071056</WorkshopItemId>
     <NexusModId>66</NexusModId>
   </PropertyGroup>

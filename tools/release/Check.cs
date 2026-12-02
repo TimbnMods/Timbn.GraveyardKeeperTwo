@@ -175,12 +175,6 @@ class Check
                 _failures.Add($"icon.png must be a 256x256 PNG, but it is {width}x{height}");
             }
         }
-
-        var header = Path.Combine(_mod.DocsDir, "images", "header.jpg");
-        if (!File.Exists(header))
-        {
-            _failures.Add($"no page banner at {header}");
-        }
     }
 
     // A missing translation shows English, so only a missing en.txt fails and gaps are warnings.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.2.7
+
+- Works on game version 1.013.4.
+
 ## 2.2.6
 
 - Works on game version 1.012.9.

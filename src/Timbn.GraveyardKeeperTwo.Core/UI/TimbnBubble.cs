@@ -30,7 +30,7 @@ public sealed class TimbnBubble : IBubbleDrawable, IDisposable
 
     private static readonly ConstructorInfo? _withBackground = AccessTools.Constructor(
         typeof(UIWorkbenchAdditionWorldIconWidgetData),
-        [typeof(string), typeof(bool), typeof(bool), typeof(string)]);
+        [typeof(string), typeof(bool), typeof(bool), typeof(string), typeof(bool)]);
 
     private static readonly ConditionalWeakTable<UIWorkbenchAdditionWorldIconWidget, StrongBox<Color>> _gameColors = [];
 
@@ -179,7 +179,7 @@ public sealed class TimbnBubble : IBubbleDrawable, IDisposable
     private UIWorkbenchAdditionWorldIconWidgetData WidgetData()
     {
         var data = !_framed && _withBackground != null
-            ? (UIWorkbenchAdditionWorldIconWidgetData)_withBackground.Invoke([_iconId, !_crossedOut, false, null])
+            ? (UIWorkbenchAdditionWorldIconWidgetData)_withBackground.Invoke([_iconId, !_crossedOut, false, null, false])
             : new UIWorkbenchAdditionWorldIconWidgetData(_iconId, !_crossedOut);
         _sized.Add(data, this);
         return data;

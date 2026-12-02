@@ -3,7 +3,7 @@ banner: images/header.jpg
 sections:
   - title: How It Works
     olist:
-      - Buy the **Infusion Rack** tech on the Anatomy tab, right after Body Places II. It costs 50 red, 50 green and 20 blue.
+      - Research the game's **Respec Potions** tech on the Anatomy tab. It unlocks the Infusion Rack too.
       - At the Distillation Cube, distill a heart, guts or brain that has white skulls, using 20 fire and Alchemy Flasks I. You get one Spirit Solution per white skull. A heart makes a Red Spirit Solution, guts make Green and a brain makes Blue.
       - text: Build the Infusion Machine at the Morgue desk, then build an Infusion Stand into each of its two slots, one on each side.
         image: images/machine.jpg
