@@ -1,6 +1,6 @@
 # Changelog
 
-## next-minor-release
+## 1.2.0
 
 - Works on game version 1.013.4.
 - The Infusion Rack now unlocks with the game's Respec Potions tech, which took the rack's old spot on the Anatomy tab. The rack's own tech is gone.
