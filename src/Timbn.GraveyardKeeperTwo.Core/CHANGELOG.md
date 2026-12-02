@@ -1,6 +1,6 @@
 # Changelog
 
-## next-patch-release
+## 2.2.7
 
 - Works on game version 1.013.4.
 
