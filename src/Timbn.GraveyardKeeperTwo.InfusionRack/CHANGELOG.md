@@ -1,5 +1,10 @@
 # Changelog
 
+## next-minor-release
+
+- Works on game version 1.013.4.
+- The Infusion Rack now unlocks with the game's Respec Potions tech, which took the rack's old spot on the Anatomy tab. The rack's own tech is gone.
+
 ## 1.1.1
 
 - Works on game version 1.011. The infusion machine still runs on its own, with no carrier zombie needed.

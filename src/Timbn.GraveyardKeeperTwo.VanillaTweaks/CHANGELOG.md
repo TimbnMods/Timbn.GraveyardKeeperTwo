@@ -1,5 +1,9 @@
 # Changelog
 
+## next-patch-release
+
+- Works on game version 1.013.4.
+
 ## 1.14.0
 
 - Works on game version 1.011.

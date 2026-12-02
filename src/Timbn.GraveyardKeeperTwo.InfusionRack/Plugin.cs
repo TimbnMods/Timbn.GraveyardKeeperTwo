@@ -19,7 +19,6 @@ public class Plugin : TimbnFrameworkPlugin<Plugin>
 
     protected override void OnAwake()
     {
-        InfusionTech.Register(this);
         SpiritSolution.Register(this);
         SpiritRecipes.Register(this);
         InfusionStand.Register(this);
