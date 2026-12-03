@@ -14,6 +14,9 @@ public sealed class TimbnScroll(Action<TimbnPageBuilder> build) : TimbnComponent
     /// </summary>
     public float Bleed { get; set; }
 
+    /// <summary>Shows a thin scrollbar beside the area while what it holds overflows.</summary>
+    public bool Scrollbar { get; set; }
+
     protected internal override RectTransform Build(Transform parent)
     {
         var content = TimbnUi.Scroll(parent, out var scroll);
@@ -25,6 +28,11 @@ public sealed class TimbnScroll(Action<TimbnPageBuilder> build) : TimbnComponent
             viewport.offsetMax = new Vector2(reach, viewport.offsetMax.y);
             var padding = content.GetComponent<UnityEngine.UI.VerticalLayoutGroup>().padding;
             padding.left = padding.right = (int)reach;
+        }
+
+        if (Scrollbar)
+        {
+            ScrollbarHelper.Add(scroll);
         }
 
         build(BuilderFor(content));

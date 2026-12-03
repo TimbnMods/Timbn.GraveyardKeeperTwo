@@ -235,7 +235,7 @@ internal sealed partial class TimbnModsScreen : TimbnPage
         }
 
         var mod = Mod;
-        _tabs.Add(new PageTab(TimbnModsText.Overview, body => body.Scroll(scroll => _overview.Mod(scroll, mod, _draft))));
+        _tabs.Add(new PageTab(TimbnModsText.Overview, body => body.Add(new TimbnScroll(scroll => _overview.Mod(scroll, mod, _draft)) { Scrollbar = true })));
         foreach (var added in TimbnSettingsPages.For(mod.Guid))
             _tabs.Add(new PageTab(added.Title, body => added.Build(body.Root)));
     }
