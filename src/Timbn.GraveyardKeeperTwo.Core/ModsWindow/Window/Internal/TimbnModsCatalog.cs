@@ -195,7 +195,7 @@ internal static class TimbnModsCatalog
     }
 
     private static IEnumerable<TimbnModsPlugin> Plugins() => Chainloader.PluginInfos.Values
-        .Where(info => info?.Instance != null)
+        .Where(info => info?.Instance != null && !IsCompanion(info))
         .Select(info => new TimbnModsPlugin(
             info.Metadata.Name,
             info.Metadata.Version.ToString(),
@@ -203,6 +203,25 @@ internal static class TimbnModsCatalog
             info.Instance.Config,
             info.Instance is TimbnFrameworkPlugin,
             info.Instance is TimbnFrameworkPlugin timbn ? timbn.IsFeatureBroken : null));
+
+    private static bool IsCompanion(PluginInfo plugin)
+    {
+        if (plugin.Instance.Config.Count > 0 || string.IsNullOrEmpty(plugin.Location))
+        {
+            return false;
+        }
+
+        var folder = Path.GetFullPath(Path.GetDirectoryName(plugin.Location)!);
+        if (string.Equals(folder, Path.GetFullPath(Paths.PluginPath), StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        return plugin.Dependencies.Any(dependency =>
+            Chainloader.PluginInfos.TryGetValue(dependency.DependencyGUID, out var target)
+            && !string.IsNullOrEmpty(target?.Location)
+            && string.Equals(Path.GetFullPath(Path.GetDirectoryName(target!.Location)!), folder, StringComparison.OrdinalIgnoreCase));
+    }
 
     private static int BrokenCount(TimbnModsPlugin plugin) =>
         plugin.IsFeatureBroken == null ? 0 : plugin.Config.Count(pair => plugin.IsFeatureBroken(pair.Key.Key));

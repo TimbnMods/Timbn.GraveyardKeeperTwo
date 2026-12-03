@@ -4,6 +4,7 @@
 
 - The Mods window's settings page has a scrollbar.
 - A mod's scroll areas can show a scrollbar too.
+- A mod's extra DLL with no settings of its own, such as a bridge to another mod framework, no longer shows as a second mod in the Mods window.
 
 ## 2.2.7
 
