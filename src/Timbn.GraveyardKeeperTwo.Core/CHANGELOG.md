@@ -1,6 +1,6 @@
 # Changelog
 
-## next-minor-release
+## 2.3.0
 
 - The Mods window's settings page has a scrollbar.
 - A mod's scroll areas can show a scrollbar too.
