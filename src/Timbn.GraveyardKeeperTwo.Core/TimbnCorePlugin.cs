@@ -14,17 +14,17 @@ public sealed class TimbnCorePlugin : TimbnFrameworkPlugin<TimbnCorePlugin>
     public const string Version = MyPluginInfo.PLUGIN_VERSION;
 
     /// <summary>The game version these mods were last verified against.</summary>
-    public const string TestedGameVersion = "1.013.4";
+    public const string TestedGameVersion = "1.013.5";
 
     /// <summary>
     /// The <see cref="GameBuild"/> of <see cref="TestedGameVersion"/>. It tells a silent hotfix apart from the build
     /// these mods were verified on, since a hotfix can ship without a new version string.
     /// </summary>
-    public const string TestedGameBuild = "ddc880f62af3";
+    public const string TestedGameBuild = "1ca1b9c0ef67";
 
     /// <summary>
     /// A short id for the running game's code, the first twelve hex digits of Assembly-CSharp's module version id.
-    /// It changes whenever the game's scripts are rebuilt, for example "ddc880f62af3" on 1.013.4.
+    /// It changes whenever the game's scripts are rebuilt, for example "1ca1b9c0ef67" on 1.013.5.
     /// </summary>
     public static string GameBuild { get; } = typeof(MainGame).Assembly.ManifestModule.ModuleVersionId.ToString("N")[..12];
 

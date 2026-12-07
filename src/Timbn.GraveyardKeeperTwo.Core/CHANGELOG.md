@@ -1,5 +1,9 @@
 # Changelog
 
+## next-patch-release
+
+- Works on game version 1.013.5.
+
 ## 2.3.0
 
 - The Mods window's settings page has a scrollbar.
