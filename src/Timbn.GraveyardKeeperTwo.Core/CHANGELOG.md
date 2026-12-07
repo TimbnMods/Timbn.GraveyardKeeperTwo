@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.4.0
+
+- Works on game version 1.013.5.
+- Added a scrollbar to the Mods window's mod list.
+- Scrollbars are larger and have a different color.
+
 ## 2.3.0
 
 - The Mods window's settings page has a scrollbar.
