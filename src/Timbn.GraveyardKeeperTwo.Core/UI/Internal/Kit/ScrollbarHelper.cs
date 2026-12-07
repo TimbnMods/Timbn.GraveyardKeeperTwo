@@ -7,7 +7,7 @@ internal static class ScrollbarHelper
     internal const float Width = 4f;
     internal const float Spacing = 1.5f;
     private static readonly Color _track = new(0.1f, 0.1f, 0.13f, 0.65f);
-    private static readonly Color _handle = new Color32(103, 102, 105, 255);
+    private static readonly Color _handle = new Color32(163, 125, 77, 255);
 
     internal static void Add(ScrollRect scroll)
     {
