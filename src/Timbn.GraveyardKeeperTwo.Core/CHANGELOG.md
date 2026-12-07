@@ -1,6 +1,6 @@
 # Changelog
 
-## next-minor-release
+## 2.4.0
 
 - Works on game version 1.013.5.
 - The Mods window's mod list has a scrollbar.
