@@ -4,8 +4,8 @@ namespace Timbn.GraveyardKeeperTwo.Core.Framework;
 
 internal static class ScrollbarHelper
 {
-    private const float _width = 2f;
-    private const float _gap = 3f;
+    internal const float Width = 4f;
+    internal const float Spacing = 1.5f;
     private static readonly Color _track = new(0.1f, 0.1f, 0.13f, 0.65f);
     private static readonly Color _handle = new Color32(103, 102, 105, 255);
 
@@ -15,10 +15,9 @@ internal static class ScrollbarHelper
         TimbnUi.Element(bar).ignoreLayout = true;
         bar.anchorMin = new Vector2(1f, 0f);
         bar.anchorMax = Vector2.one;
-        bar.offsetMin = new Vector2(-_width, 0f);
+        bar.offsetMin = new Vector2(-Width, 0f);
         bar.offsetMax = Vector2.zero;
         bar.gameObject.AddComponent<Image>().color = _track;
-        scroll.content.GetComponent<VerticalLayoutGroup>().padding.right += (int)(_gap + _width);
 
         var area = TimbnUi.Stretch(TimbnUi.Box(bar, "Sliding Area"));
         var handle = TimbnUi.Stretch(TimbnUi.Box(area, "Handle"));
@@ -32,6 +31,7 @@ internal static class ScrollbarHelper
         scrollbar.transition = Selectable.Transition.None;
         scrollbar.navigation = TimbnUi.NoNavigation;
         scroll.verticalScrollbar = scrollbar;
-        scroll.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHide;
+        scroll.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.AutoHideAndExpandViewport;
+        scroll.verticalScrollbarSpacing = Spacing;
     }
 }

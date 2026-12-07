@@ -1,8 +1,13 @@
 # Changelog
 
-## next-patch-release
+## next-minor-release
 
 - Works on game version 1.013.5.
+- The Mods window's mod list has a scrollbar.
+- Scrollbars are twice as wide and take no room while they are hidden.
+- Cards in the Mods window and mod windows no longer lose their background.
+- Mods can read how much room a scrollbar takes, to size a column around it.
+- A scroll area's bleed setting no longer does anything.
 
 ## 2.3.0
 

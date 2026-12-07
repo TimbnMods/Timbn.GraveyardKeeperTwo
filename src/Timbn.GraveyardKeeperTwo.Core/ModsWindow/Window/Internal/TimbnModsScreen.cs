@@ -126,7 +126,11 @@ internal sealed partial class TimbnModsScreen : TimbnPage
                     FocusWhenShown = true,
                     Picked = _ => _body?.FocusFirst(),
                 };
-                left.Scroll(scroll => scroll.Add(_list));
+
+                left.Add(new TimbnScroll(scroll => scroll.Add(_list))
+                {
+                    Scrollbar = true
+                });
             },
             right =>
             {
@@ -156,7 +160,8 @@ internal sealed partial class TimbnModsScreen : TimbnPage
         var versionLine = TimbnText.WidthOf(page, TimbnModsText.GameVersion, TimbnTextKind.Name) + _titleLineGap + TimbnText.WidthOf(page, Application.version, TimbnTextKind.Detail);
         var screen = ((RectTransform)page.Root.GetComponentsInParent<Canvas>(true).Last().transform).rect.width;
         var cap = Mathf.Floor(screen * TimbnModsWindowHost.WidthPercent.Value / 100f * _listMaxShare);
-        return Mathf.Max(Mathf.Min(TimbnList.WidthFor(page, entries), cap), _headerInset + versionLine);
+        var modList = Mathf.Min(TimbnList.WidthFor(page, entries) + TimbnScroll.ScrollbarWidth, cap);
+        return Mathf.Max(modList, _headerInset + versionLine);
     }
 
     // Opens the window and closes it again in the same frame so nothing is drawn, which gets everything it needs ready.

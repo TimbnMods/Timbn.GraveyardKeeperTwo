@@ -1,5 +1,6 @@
 using LazyBearTechnology;
 using TMPro;
+using UnityEngine.AddressableAssets;
 using UnityEngine.UI;
 
 namespace Timbn.GraveyardKeeperTwo.Core.Framework;
@@ -14,13 +15,15 @@ internal static class TimbnTheme
     private const string _slotSelectionPath = "Selection";
     private const string _redButtonPath = "GenericWIndowLayout/Content/Keyboard/ButtonContent/RedButtonWithTextStretch";
     private const string _titlePath = "GenericWIndowLayout/Frame/HeaderGroup/Header";
-    private const string _scrollPath = "GenericWIndowLayout/Content/Keyboard/Scroll";
     private const string _splitterPath = "Content/Pages/CharInspirationPage/Splitter";
     private const string _slotPlusPath = "Root/Plus";
     private const string _slatePath = "Content/Pages/CharInspirationPage/TopBack";
     private const string _goldBarPath = "Content/HeaderGroup/Background";
     private const string _tabBarPath = "Content/HeaderGroup";
     private const string _sectionPath = "Content/Pages/CharMainPage/PerksAndBuffs/Scroll View/Viewport/Content/Buffs Widget/HeaderBackGround";
+
+    // The save slot's AssetReferenceImage clears this sprite while the slot is disabled.
+    private const string _cardPlateKey = "25ea54deec1a4b245afef4104a7d574d[craft_window-craft_plate]";
 
     // The clear edge left and right of each kind of art, measured in game from screen pixels against the outline the
     // text and every control draw first (2 px a unit). The small arrow, minus, plus and rebind buttons keep 4, the red
@@ -44,9 +47,6 @@ internal static class TimbnTheme
     private static readonly AccessTools.FieldRef<UISaveSlotsWindow, UISaveSlot> _slotPrefab =
         AccessTools.FieldRefAccess<UISaveSlotsWindow, UISaveSlot>("uiSaveSlotPrefab");
 
-    private static readonly AccessTools.FieldRef<UISaveSlot, Image> _slotBack =
-        AccessTools.FieldRefAccess<UISaveSlot, Image>("slotBack");
-
     private static readonly AccessTools.FieldRef<UISaveSlot, TextStyle> _slotNameStyle =
         AccessTools.FieldRefAccess<UISaveSlot, TextStyle>("timePart2Style");
 
@@ -64,6 +64,8 @@ internal static class TimbnTheme
 
     private static readonly AccessTools.FieldRef<UIGameBindingElement, LazyButton> _bindButton =
         AccessTools.FieldRefAccess<UIGameBindingElement, LazyButton>("button");
+
+    private static Sprite? _cardPlate;
 
     /// <summary>A save slot's name line, the yellow every setting and mod is named in.</summary>
     internal static TimbnTextStyle Name => new(Slot is { } slot ? _slotNameStyle(slot) : null, 16f);
@@ -83,7 +85,18 @@ internal static class TimbnTheme
     /// <summary>The white of a section plate's title, such as the Character window's Buffs header.</summary>
     internal static TimbnTextStyle SectionText => StyleOf(Section?.Find("Header"));
 
-    internal static TimbnSkin Card => new(Slot is { } slot ? _slotBack(slot) : null);
+    internal static TimbnSkin Card
+    {
+        get
+        {
+            if (!_cardPlate)
+            {
+                _cardPlate = Addressables.LoadAssetAsync<Sprite>(_cardPlateKey).WaitForCompletion();
+            }
+
+            return new TimbnSkin(_cardPlate, Image.Type.Sliced);
+        }
+    }
 
     internal static TimbnSkin CardHighlight => SkinOf(Slot?.transform.Find(_slotSelectionPath));
 
@@ -153,8 +166,6 @@ internal static class TimbnTheme
         TimbnUi.Fixed(bar.transform, height: source.rect.height);
         return bar;
     }
-
-    internal static GameObject Scroll(Transform parent) => Clone(Part(Binding, _scrollPath).gameObject, parent);
 
     internal static CharPageTabButton? TabTemplate => Character is { } window ? _tab(window) : null;
 
@@ -277,6 +288,14 @@ internal readonly struct TimbnSkin
         Type = source != null ? source.type : Image.Type.Simple;
         Color = source != null ? source.color : Color.clear;
         Multiplier = source != null ? source.pixelsPerUnitMultiplier : 1f;
+    }
+
+    public TimbnSkin(Sprite? sprite, Image.Type type)
+    {
+        Sprite = sprite;
+        Type = type;
+        Color = Color.white;
+        Multiplier = 1f;
     }
 
     public Sprite? Sprite { get; }

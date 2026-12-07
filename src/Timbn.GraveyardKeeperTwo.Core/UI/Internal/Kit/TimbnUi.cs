@@ -227,9 +227,6 @@ internal static class TimbnUi
     /// </summary>
     internal const float EntryGap = 0f;
 
-    // The scroll's mask sprite has clear pixels along each edge, so what touches the edge of a scroll's area is cut off by this much.
-    internal const float MaskClip = 1f;
-
     /// <summary>The share of a row's room a control takes after its title, so a description has the rest.</summary>
     internal const float ControlShare = 0.20f;
 
@@ -287,43 +284,37 @@ internal static class TimbnUi
     }
 
     /// <summary>
-    /// A copy of the controls window's scroll area, with the game's scrollbar and smooth wheel scrolling, returning its
-    /// content, a column that grows with what is put in it. The caller sizes the scroll area itself.
+    /// A vertical scroll area with the game's smooth wheel scrolling, returning its content, a column that grows with what
+    /// is put in it. The caller sizes the scroll area itself.
     /// </summary>
     internal static RectTransform Scroll(Transform parent, out ScrollRect scroll)
     {
-        var copy = (RectTransform)TimbnTheme.Scroll(parent).transform;
-        scroll = copy.GetComponent<ScrollRect>();
+        var root = Box(parent, "Scroll");
+        // A clear image so the wheel scrolls over the gaps between rows too.
+        root.gameObject.AddComponent<Image>().color = Color.clear;
+        scroll = root.gameObject.AddComponent<ScrollRect>();
+        scroll.horizontal = false;
+        scroll.movementType = ScrollRect.MovementType.Clamped;
+        scroll.inertia = false;
 
-        // The controls window's viewport sits a few units inside its scroll, so the first row would start below the
-        // columns beside it. Its mask is clear along every edge, so it reaches out by that much and the content comes back in.
-        if (scroll.viewport is { } viewport)
-        {
-            Stretch(viewport);
-            viewport.offsetMin = new Vector2(-MaskClip, -MaskClip);
-            viewport.offsetMax = new Vector2(MaskClip, MaskClip);
-        }
+        var viewport = Stretch(Box(root, "Viewport"));
+        viewport.pivot = Vector2.up;
+        viewport.gameObject.AddComponent<RectMask2D>();
+        scroll.viewport = viewport;
 
-        // The controls window's scroll shades its top and bottom edges all the time, which reads as a dark line across
-        // the first and last rows here.
-        foreach (var fade in new[] { "FadeTop", "FadeBot" })
-        {
-            if (copy.Find(fade) is { } shade)
-                UnityEngine.Object.Destroy(shade.gameObject);
-        }
+        var list = Box(viewport, "Content");
+        list.anchorMin = Vector2.up;
+        list.anchorMax = Vector2.one;
+        list.pivot = new Vector2(0.5f, 1f);
+        list.sizeDelta = Vector2.zero;
+        scroll.content = list;
+        SmoothMouseWheelScroll.Ensure(scroll, 21f);
 
-        var list = scroll.content;
-        foreach (Transform child in list)
-            UnityEngine.Object.Destroy(child.gameObject);
-
-        var layout = list.GetComponent<VerticalLayoutGroup>() ?? list.gameObject.AddComponent<VerticalLayoutGroup>();
-        layout.padding = new RectOffset((int)MaskClip, (int)MaskClip, (int)MaskClip, (int)MaskClip);
-        layout.spacing = 0f;
+        var layout = list.gameObject.AddComponent<VerticalLayoutGroup>();
         layout.childControlWidth = layout.childControlHeight = true;
         layout.childForceExpandWidth = true;
         layout.childForceExpandHeight = false;
-        var fitter = list.GetComponent<ContentSizeFitter>() ?? list.gameObject.AddComponent<ContentSizeFitter>();
-        fitter.verticalFit = ContentSizeFitter.FitMode.PreferredSize;
+        list.gameObject.AddComponent<ContentSizeFitter>().verticalFit = ContentSizeFitter.FitMode.PreferredSize;
         return list;
     }
 
