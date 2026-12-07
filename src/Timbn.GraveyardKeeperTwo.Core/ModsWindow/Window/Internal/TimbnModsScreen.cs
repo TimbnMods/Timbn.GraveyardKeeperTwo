@@ -333,7 +333,7 @@ internal sealed partial class TimbnModsScreen : TimbnPage
         {
             row.Add(new TimbnSpace(width: _headerInset));
             fill(row);
-        }),
+        }, gap: 0f),
         gap: 0f,
         height: _cardHeight);
 
