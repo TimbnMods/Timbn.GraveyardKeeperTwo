@@ -13,6 +13,8 @@ public static partial class TimbnGameIds
         public const string AlchemyBattlePotions2 = "alchemy_battle_potions_2";
         /// <summary>Battle Potions III</summary>
         public const string AlchemyBattlePotions3 = "alchemy_battle_potions_3";
+        /// <summary>Battle Potions IV</summary>
+        public const string AlchemyBattlePotions4 = "alchemy_battle_potions_4";
         /// <summary>Alchemy, Distillation</summary>
         public const string AlchemyDistillation = "alchemy_distillation";
         /// <summary>Crafting Potions</summary>
@@ -21,6 +23,8 @@ public static partial class TimbnGameIds
         public const string AlchemyItemStar1 = "alchemy_item_star_1";
         /// <summary>Alchemy, Advanced</summary>
         public const string AlchemyLab2 = "alchemy_lab_2";
+        /// <summary>Help from Linda and Albert</summary>
+        public const string AlchemyLindaAlbert = "alchemy_linda_albert";
         /// <summary>Laboratory II</summary>
         public const string AlchemyMix2PlaceP = "alchemy_mix_2_place_p";
         /// <summary>Practical Potions</summary>
@@ -289,6 +293,8 @@ public static partial class TimbnGameIds
         public const string ReinforcedBeam = "reinforced_beam";
         /// <summary>Reinforced Plank</summary>
         public const string ReinforcedPlank = "reinforced_plank";
+        /// <summary>Respec Potions</summary>
+        public const string RespecPotions = "respec_potions";
         /// <summary>Reanimation II</summary>
         public const string ResurrectionAdvanced = "resurrection_advanced";
         /// <summary>Reanimation Liquid</summary>
@@ -437,6 +443,8 @@ public static partial class TimbnGameIds
         public const string Towers2 = "towers_2";
         /// <summary>Archers Tower III</summary>
         public const string Towers3 = "towers_3";
+        /// <summary>Help from Jack and Gunther</summary>
+        public const string TowersJackGunther = "towers_jack_gunther";
         /// <summary>The Concept of Wood</summary>
         public const string WoodBasic = "wood_basic";
         /// <summary>Wooden Joint</summary>
@@ -455,6 +463,10 @@ public static partial class TimbnGameIds
         public const string WritingTools1 = "writing_tools_1";
         /// <summary>Writing Tools II</summary>
         public const string WritingTools2 = "writing_tools_2";
+        /// <summary>Zombie Potions</summary>
+        public const string ZombieExpPotions1 = "zombie_exp_potions_1";
+        /// <summary>Zombie Potions II</summary>
+        public const string ZombieExpPotions2 = "zombie_exp_potions_2";
         /// <summary>Zombie Gardening</summary>
         public const string ZombieGardening = "zombie_gardening";
         /// <summary>Zombie Marble Mining</summary>

@@ -28,9 +28,9 @@ public static partial class TimbnGameIds
             public const string FirewoodShedKitchen2 = "firewood_shed_kitchen_2";
             /// <summary>Formulation Bench</summary>
             public const string FormulationBench = "formulation_bench";
-            /// <summary>Alchemy Tools II</summary>
+            /// <summary>Alchemy Boosts: Dissolution</summary>
             public const string ToolGrind = "tool_grind";
-            /// <summary>Alchemy Tools I</summary>
+            /// <summary>Alchemy Boosts: Synthesis</summary>
             public const string ToolMix = "tool_mix";
         }
 
@@ -203,6 +203,7 @@ public static partial class TimbnGameIds
             public const string ChoppingSpot = "chopping_spot";
             /// <summary>Circular Saw</summary>
             public const string CircularSaw = "circular_saw";
+            /// <summary>Coal Shed</summary>
             public const string CoalShed1 = "coal_shed_1";
             /// <summary>Firewood shed I</summary>
             public const string FirewoodShed1 = "firewood_shed_1";
@@ -249,6 +250,8 @@ public static partial class TimbnGameIds
         /// <summary>The stations and bench extensions no build desk builds, such as <c>KitchenOven</c> for kitchen_oven.</summary>
         public static class Placed
         {
+            /// <summary>Hypno Charger</summary>
+            public const string AstrologersHypnoCharger = "astrologers_hypno_charger";
             /// <summary>Compost Pile</summary>
             public const string CompostPile1 = "compost_pile_1";
             /// <summary>Compost Pile II</summary>
@@ -271,6 +274,8 @@ public static partial class TimbnGameIds
             public const string StoneZombieSource1 = "stone_zombie_source_1";
             /// <summary>Zombie Stone Quarry</summary>
             public const string StoneZombieSource2 = "stone_zombie_source_2";
+            /// <summary>Zombie Fishing Place</summary>
+            public const string ZombieFishingSpotSign = "zombie_fishing_spot_sign";
         }
     }
 }

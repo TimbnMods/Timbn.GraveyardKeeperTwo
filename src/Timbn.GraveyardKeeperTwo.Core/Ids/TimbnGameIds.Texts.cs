@@ -21,6 +21,8 @@ public static partial class TimbnGameIds
         public const string BtnExtract = "btn_extract";
         /// <summary>Move all identical items.</summary>
         public const string BtnHintMoveAllIdenticalItems = "btn_hint_move_all_identical_items";
+        /// <summary>Take pinned items</summary>
+        public const string BtnHintTakePinnedItems = "btn_hint_take_pinned_items";
         /// <summary>Pick up body</summary>
         public const string BtnLiftBody = "btn_lift_body";
         /// <summary>No</summary>
@@ -73,6 +75,14 @@ public static partial class TimbnGameIds
         public const string ControlQslot3 = "control_qslot_3";
         /// <summary>Quickslot 4</summary>
         public const string ControlQslot4 = "control_qslot_4";
+        /// <summary>Quickslot 5</summary>
+        public const string ControlQslot5 = "control_qslot_5";
+        /// <summary>Quickslot 6</summary>
+        public const string ControlQslot6 = "control_qslot_6";
+        /// <summary>Quickslot 7</summary>
+        public const string ControlQslot7 = "control_qslot_7";
+        /// <summary>Quickslot 8</summary>
+        public const string ControlQslot8 = "control_qslot_8";
         /// <summary>Quests</summary>
         public const string ControlQuests = "control_quests";
         /// <summary>Work</summary>
@@ -179,7 +189,7 @@ public static partial class TimbnGameIds
         public const string FightLost = "fight_lost";
         /// <summary>I must equip sword and armor</summary>
         public const string FightStartEquipmentReason = "fight_start_equipment_reason";
-        /// <summary>I need to drop the items I'm carrying over my head.</summary>
+        /// <summary>I need to drop the items I'm carrying above my head.</summary>
         public const string FightStartOverheadReason = "fight_start_overhead_reason";
         /// <summary>Dead!</summary>
         public const string FightWindowDead = "fight_window_dead";
@@ -195,6 +205,10 @@ public static partial class TimbnGameIds
         public const string HintBuild = "hint_build";
         /// <summary>Climb</summary>
         public const string HintClimb = "hint_climb";
+        /// <summary>Climb Down</summary>
+        public const string HintClimbDown = "hint_climb_down";
+        /// <summary>Climb Up</summary>
+        public const string HintClimbUp = "hint_climb_up";
         /// <summary>Craft</summary>
         public const string HintCraft = "hint_craft";
         /// <summary>Cremate</summary>
@@ -343,12 +357,18 @@ public static partial class TimbnGameIds
         public const string TipFold = "tip_fold";
         /// <summary>Action</summary>
         public const string TipItemAction = "tip_item_action";
+        /// <summary>Milestones</summary>
+        public const string TipMapWaypoints = "tip_map_waypoints";
         /// <summary>Move All</summary>
         public const string TipMoveAllItems = "tip_move_all_items";
         /// <summary>Move All Duplicates</summary>
         public const string TipMoveSimilarItems = "tip_move_similar_items";
         /// <summary>Next</summary>
         public const string TipNext = "tip_next";
+        /// <summary>Less</summary>
+        public const string TipPinLess = "tip_pin_less";
+        /// <summary>More</summary>
+        public const string TipPinMore = "tip_pin_more";
         /// <summary>Previous</summary>
         public const string TipPrev = "tip_prev";
         /// <summary>Roll Name</summary>
@@ -359,14 +379,20 @@ public static partial class TimbnGameIds
         public const string TipSelect = "tip_select";
         /// <summary>Switch</summary>
         public const string TipSwitch = "tip_switch";
+        /// <summary>Take pinned</summary>
+        public const string TipTakePinnedItems = "tip_take_pinned_items";
         /// <summary>Details</summary>
         public const string TipUnfold = "tip_unfold";
         /// <summary>Add mastery</summary>
         public const string UiAddMastery = "ui_add_mastery";
         /// <summary>Add To Queue</summary>
         public const string UiAddToQueue = "ui_add_to_queue";
+        /// <summary>Alchemy Boosts</summary>
+        public const string UiAlchemyBoostersList = "ui_alchemy_boosters_list";
         /// <summary>Keep the shelf stocked, to provide empty flasks for alchemy</summary>
         public const string UiAlchemyFlask1Shed = "ui_alchemy_flask_1_shed";
+        /// <summary>Recipes</summary>
+        public const string UiAlchemyRecipes = "ui_alchemy_recipes";
         /// <summary>Apply</summary>
         public const string UiApply = "ui_apply";
         /// <summary>Attack</summary>
@@ -561,6 +587,8 @@ public static partial class TimbnGameIds
         public const string UiHintExtentionFor = "ui_hint_extention_for";
         /// <summary>Grave</summary>
         public const string UiHintGrave = "ui_hint_grave";
+        /// <summary>I need to equip a Hammer to place grave decorations.</summary>
+        public const string UiHintHammerNeed = "ui_hint_hammer_need";
         /// <summary>Hold %1 to switch to your alternate quick slots.</summary>
         public const string UiHoldRbChangeQuickuseSlots = "ui_hold_rb_change_quickuse_slots";
         /// <summary>Select a slot to equip this item:</summary>
@@ -595,7 +623,7 @@ public static partial class TimbnGameIds
         public const string UiMenuPlay = "ui_menu_play";
         /// <summary>Mods</summary>
         public const string UiMods = "ui_mods";
-        /// <summary>{0}' needs BepInEx. See {1} in the game folder.</summary>
+        /// <summary>"{0}" needs BepInEx. See {1} in the game folder.</summary>
         public const string UiModsBepinexBody = "ui_mods_bepinex_body";
         /// <summary>BepInEx {0} found</summary>
         public const string UiModsBepinexFound = "ui_mods_bepinex_found";
@@ -607,6 +635,10 @@ public static partial class TimbnGameIds
         public const string UiModsBepinexNotFound = "ui_mods_bepinex_not_found";
         /// <summary>BepInEx {0} found but not running. Restart the game or see {1}.</summary>
         public const string UiModsBepinexNotRunning = "ui_mods_bepinex_not_running";
+        /// <summary>BepInEx did not load this mod. See BepInEx/LogOutput.log.</summary>
+        public const string UiModsBepinexPluginNotLoaded = "ui_mods_bepinex_plugin_not_loaded";
+        /// <summary>Failed to start: {0}</summary>
+        public const string UiModsBepinexPluginStartError = "ui_mods_bepinex_plugin_start_error";
         /// <summary>Disable</summary>
         public const string UiModsDisable = "ui_mods_disable";
         /// <summary>No code mods found.</summary>
@@ -619,7 +651,7 @@ public static partial class TimbnGameIds
         public const string UiModsKindNative = "ui_mods_kind_native";
         /// <summary>Workshop</summary>
         public const string UiModsOpenWorkshop = "ui_mods_open_workshop";
-        /// <summary>Restart the game to finish installing '{0}'.</summary>
+        /// <summary>Restart the game to finish installing "{0}".</summary>
         public const string UiModsRestartBody = "ui_mods_restart_body";
         /// <summary>Restart required</summary>
         public const string UiModsRestartHeader = "ui_mods_restart_header";
@@ -723,8 +755,12 @@ public static partial class TimbnGameIds
         public const string UiPerk = "ui_perk";
         /// <summary>Perks</summary>
         public const string UiPerks = "ui_perks";
+        /// <summary>Pin</summary>
+        public const string UiPin = "ui_pin";
         /// <summary>Pin to Hot bar</summary>
         public const string UiPinHotBar = "ui_pin_hot_bar";
+        /// <summary>Pinned Recipes</summary>
+        public const string UiPinnedRecipes = "ui_pinned_recipes";
         /// <summary>Place</summary>
         public const string UiPlace = "ui_place";
         /// <summary>Plant</summary>
@@ -809,6 +845,8 @@ public static partial class TimbnGameIds
         public const string UiSave = "ui_save";
         /// <summary>Date</summary>
         public const string UiSaveDate = "ui_save_date";
+        /// <summary>The game was not saved: the save file could not be written. Check the free disk space and make sure that your antivirus or System ransomware protection is not blocking the game.</summary>
+        public const string UiSaveFailed = "ui_save_failed";
         /// <summary>Import Save</summary>
         public const string UiSaveImport = "ui_save_import";
         /// <summary>Remove Save</summary>
@@ -883,6 +921,8 @@ public static partial class TimbnGameIds
         public const string UiSurveyRequirements = "ui_survey_requirements";
         /// <summary>Talent</summary>
         public const string UiTalent = "ui_talent";
+        /// <summary>Event Decorations</summary>
+        public const string UiTempEventToggle = "ui_temp_event_toggle";
         /// <summary>Add a tombstone to the grave</summary>
         public const string UiTombstoneEmpty = "ui_tombstone_empty";
         /// <summary>Traders</summary>
@@ -919,6 +959,14 @@ public static partial class TimbnGameIds
         public const string UiZombieWndwChar = "ui_zombie_wndw_char";
         /// <summary>Perks</summary>
         public const string UiZombieWndwPerks = "ui_zombie_wndw_perks";
+        /// <summary>Watch</summary>
+        public const string UiZombiesFollow = "ui_zombies_follow";
+        /// <summary>Return</summary>
+        public const string UiZombiesReturn = "ui_zombies_return";
+        /// <summary>Cancel return</summary>
+        public const string UiZombiesReturnCancel = "ui_zombies_return_cancel";
+        /// <summary>World</summary>
+        public const string UiZombiesWorld = "ui_zombies_world";
         /// <summary>Test 493 Zone</summary>
         public const string Wz493DevPlaygroundTest = "wz_493_dev_playground_test";
         /// <summary>Alchemy Lab</summary>

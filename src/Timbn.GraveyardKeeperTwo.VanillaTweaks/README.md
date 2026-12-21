@@ -8,9 +8,7 @@ The mod is many small tweaks that don't depend on each other. Each one has its o
 
 - `StrayTechPoints` (`CollectStrayTechPoints`) pulls a tech point orb to the player when it settles off the walkable ground.
 - `SermonResultDataPatch` (`SermonFaithRounding`) swaps the game's `Math.Round` on ceremony faith for one that snaps the float error first, so Priest's 3.5 doesn't round down.
-- `StuckCarriers` and `ZombieWgoDataStuckCarriersPatch` (`StuckCarriers`) send a supplier zombie with nowhere to put its item back to its station with the no storage icon.
 - `StuckResourceWorkers` and `ZombieWgoDataStuckResourceWorkersPatch` (`StuckResourceWorkers`) free the work spots a dismantled stand left taken, including ones already lost in a save.
-- `ConveyorLoopCrash` and `ConveyorComponentPatch` (`ConveyorLoopCrash`) stop the crash from a conveyor loop feeding another loop. `HighlightConveyorLoops` draws arrows and a red square on the belt to remove.
 - `BuiltEarlyQuests` (`BuiltEarlyQuests`) finishes the choir and organ quest steps when the building already exists, checked on load and when the step starts.
 - `UnreachableDismantle` with `PlayerWorkComponentPatch` and `WgoDataPatch` (`DismantleUnreachable`) lets the player work on a station blocked by a fence or wall.
 - `LostItems` (`SoftLockedBoards` and `LostQuestItems`) adds Larry talks through Core's `Dialog.AddTalk` that give back two boards or the Inquisitor's medallion when the player is stuck without them.
@@ -22,7 +20,7 @@ The mod is many small tweaks that don't depend on each other. Each one has its o
 
 ## Config
 
-Keys sit in three sections, `Bug Fixes`, `Soft Locks` and `Tweaks`. Everything is on by default except `BedSaveWhenRested` and `TechPointCap` (999, the game's cap). `UnstuckKey` defaults to Ctrl+U and clearing it turns the key off, and `UnstuckRange` is 1 to 100 world units (default 30). `HighlightConveyorLoops` needs `ConveyorLoopCrash`. `TimbnConfig.CarryOver` moves values over from the old section and key names, so don't rename a key.
+Keys sit in three sections, `Bug Fixes`, `Soft Locks` and `Tweaks`. Everything is on by default except `BedSaveWhenRested` and `TechPointCap` (999, the game's cap). `UnstuckKey` defaults to Ctrl+U and clearing it turns the key off, and `UnstuckRange` is 1 to 100 world units (default 30). `TimbnConfig.CarryOver` moves values over from the old section and key names, so don't rename a key.
 
 ## Translating
 

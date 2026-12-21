@@ -222,6 +222,7 @@ public static partial class TimbnGameIds
         public const string ResurrectionWork = "resurrection_work";
         public const string ResurrectionWorkLoop = "resurrection_work_loop";
         public const string RoyalMailbox = "royal_mailbox";
+        public const string SantasBells = "santas_bells";
         public const string SarcophagusBreak = "sarcophagus_break";
         public const string SawhorseWorking = "sawhorse_working";
         public const string Scout1 = "scout_1";

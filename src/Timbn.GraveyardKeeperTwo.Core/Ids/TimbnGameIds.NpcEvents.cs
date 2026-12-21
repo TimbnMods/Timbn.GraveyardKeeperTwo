@@ -146,6 +146,7 @@ public static partial class TimbnGameIds
             public const string GoHome = "go_home";
             public const string RollAction = "roll_action";
             public const string StartAction = "start_action";
+            public const string WentHome = "went_home";
         }
 
         /// <summary>Script npc_head_of_the_guards, run by npc_head_of_the_guards.</summary>
