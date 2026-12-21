@@ -10,13 +10,7 @@ internal static class PluginConfig
 
     public static ConfigEntry<bool> SermonFaithRounding { get; private set; } = null!;
 
-    public static ConfigEntry<bool> StuckCarriers { get; private set; } = null!;
-
     public static ConfigEntry<bool> StuckResourceWorkers { get; private set; } = null!;
-
-    public static ConfigEntry<bool> ConveyorLoopCrash { get; private set; } = null!;
-
-    public static ConfigEntry<bool> HighlightConveyorLoops { get; private set; } = null!;
 
     public static ConfigEntry<bool> BuiltEarlyQuests { get; private set; } = null!;
 
@@ -55,14 +49,6 @@ internal static class PluginConfig
             + "parishioner, but the game stores 0.35 as a number just under it, so at 10, 30, 50 parishioners "
             + "and so on a total of 3.5 can land just under 3.5 and round down, and Priest adds nothing.");
 
-        StuckCarriers = config.Bind(
-            _bugFixes,
-            nameof(StuckCarriers),
-            true,
-            "When a zombie supplier has nowhere to put its item, it shows the no storage icon the game already "
-            + "uses for gardeners and walks back to its Zombie Supplier Station instead of standing where it is. "
-            + "It goes on with its work as soon as there is room, as it would anyway.");
-
         StuckResourceWorkers = config.Bind(
             _bugFixes,
             nameof(StuckResourceWorkers),
@@ -72,21 +58,6 @@ internal static class PluginConfig
             + "Once every spot was taken, a zombie stood in place swinging its tool forever. Spots "
             + "are now freed when a zombie leaves its stand, spots already lost in a save are freed when it loads, "
             + "and a stranded zombie goes back to work as soon as a spot is free.");
-
-        ConveyorLoopCrash = config.Bind(
-            _bugFixes,
-            nameof(ConveyorLoopCrash),
-            true,
-            "Stops the game from closing on its own a few seconds after a save loads when a loop of conveyors "
-            + "feeds another loop and the first one runs empty or jams, for example a splitter that sends part of "
-            + "its coal back into the chest before it. Your conveyors keep moving items as before.");
-
-        HighlightConveyorLoops = config.Bind(
-            _bugFixes,
-            nameof(HighlightConveyorLoops),
-            true,
-            "When a conveyor loop like that is found, traces it with arrows and draws a red square on the belt to remove to break it. "
-            + "A notice shows either way. Needs ConveyorLoopCrash.");
 
         BuiltEarlyQuests = config.Bind(
             _softLocks,
@@ -168,7 +139,6 @@ internal static class PluginConfig
             config,
             (CollectStrayTechPoints, "TechPoints", "CollectStray"),
             (SermonFaithRounding, "Sermons", "FaithRounding"),
-            (StuckCarriers, "Carriers", "ShowWhenStuck"),
             (BuiltEarlyQuests, "Quests", "BuiltEarly"),
             (DismantleUnreachable, "Building", "DismantleUnreachable"),
             (SoftLockedBoards, "Boards", "SoftLockedBoards"),

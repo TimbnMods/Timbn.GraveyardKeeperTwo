@@ -8,8 +8,6 @@ public class Plugin : TimbnFrameworkPlugin<Plugin>
 {
     internal UnreachableDismantle Dismantle { get; private set; } = null!;
 
-    internal ConveyorLoopCrash ConveyorLoops { get; private set; } = null!;
-
     internal SortIntoBags BagSorting { get; } = new();
 
     protected override void BindConfig(ConfigFile config) => PluginConfig.Bind(config);
@@ -29,13 +27,11 @@ public class Plugin : TimbnFrameworkPlugin<Plugin>
     {
         TechPointCap.Register(this);
         StrayTechPoints.Register(this);
-        StuckCarriers.Register(this);
         StuckResourceWorkers.Register(this);
         BuiltEarlyQuests.Register(this);
         Dismantle = UnreachableDismantle.Register(this);
         LostItems.Register(this);
         BedSaveWhenRested.Register(this);
-        ConveyorLoops = ConveyorLoopCrash.Register(this);
     }
 
     protected override void OnUpdate()

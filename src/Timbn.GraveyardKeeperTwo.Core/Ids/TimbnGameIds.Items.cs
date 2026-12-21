@@ -485,22 +485,23 @@ public static partial class TimbnGameIds
         public const string ExpOrangePotion = "exp_orange_potion";
         /// <summary>Toxic Potion II</summary>
         public const string ExpOrangePotion2 = "exp_orange_potion_2";
-        /// <summary>Toxic Potion</summary>
+        /// <summary>Toxic Potion. Add 25 to a zombie through Embalming</summary>
         public const string ExpPotionB1 = "exp_potion_b_1";
-        /// <summary>Toxic Potion II</summary>
+        /// <summary>Toxic Potion II. Add 100 to a zombie through Embalming</summary>
         public const string ExpPotionB2 = "exp_potion_b_2";
-        /// <summary>Toxic Potion</summary>
+        /// <summary>Toxic Potion. Add 25 to a zombie through Embalming</summary>
         public const string ExpPotionG1 = "exp_potion_g_1";
-        /// <summary>Toxic Potion II</summary>
+        /// <summary>Toxic Potion II. Add 100 to a zombie through Embalming</summary>
         public const string ExpPotionG2 = "exp_potion_g_2";
-        /// <summary>Toxic Potion</summary>
+        /// <summary>Toxic Potion. Add 25 to a zombie through Embalming</summary>
         public const string ExpPotionR1 = "exp_potion_r_1";
-        /// <summary>Toxic Potion II</summary>
+        /// <summary>Toxic Potion II. Add 100 to a zombie through Embalming</summary>
         public const string ExpPotionR2 = "exp_potion_r_2";
         /// <summary>Toxic Potion</summary>
         public const string ExpRedPotion = "exp_red_potion";
         /// <summary>Toxic Potion II</summary>
         public const string ExpRedPotion2 = "exp_red_potion_2";
+        /// <summary>Toxic Respec Potion. Reset zombie perks through Embalming.</summary>
         public const string ExpRespecPotionZ = "exp_respec_potion_z";
         /// <summary>Toxic Potion</summary>
         public const string ExpYellowPotion = "exp_yellow_potion";
@@ -624,6 +625,8 @@ public static partial class TimbnGameIds
         public const string GraveBotMrb1 = "grave_bot_mrb_1";
         /// <summary>Marble Fence II</summary>
         public const string GraveBotMrb2 = "grave_bot_mrb_2";
+        public const string GraveBotMrb3 = "grave_bot_mrb_3";
+        public const string GraveBotMrb4 = "grave_bot_mrb_4";
         /// <summary>Stone Fence I</summary>
         public const string GraveBotStn1 = "grave_bot_stn_1";
         /// <summary>Stone Fence II</summary>
@@ -636,6 +639,8 @@ public static partial class TimbnGameIds
         public const string GraveTopMrb1 = "grave_top_mrb_1";
         /// <summary>Marble Cross II</summary>
         public const string GraveTopMrb2 = "grave_top_mrb_2";
+        public const string GraveTopMrb3 = "grave_top_mrb_3";
+        public const string GraveTopMrb4 = "grave_top_mrb_4";
         /// <summary>Gravestone I</summary>
         public const string GraveTopStn1 = "grave_top_stn_1";
         /// <summary>Gravestone II</summary>
@@ -878,6 +883,7 @@ public static partial class TimbnGameIds
         public const string Pike2 = "pike_2";
         /// <summary>Knight's Spear</summary>
         public const string Pike3 = "pike_3";
+        /// <summary>Respec Potion. Drink it to reset all perk points</summary>
         public const string PlayerRespecPotion = "player_respec_potion";
         /// <summary>Polished Bronze</summary>
         public const string PolishedBronze = "polished_bronze";
@@ -960,6 +966,12 @@ public static partial class TimbnGameIds
         /// <summary>Pro Rod</summary>
         public const string ProRod = "pro_rod";
         public const string ProsperityItem = "prosperity_item";
+        /// <summary>Zombie Protection Potion. Temporarily increases the Defense of all allied fighters. Combat only.</summary>
+        public const string ProtectionPotion = "protection_potion";
+        /// <summary>Zombie Protection Potion II. Temporarily increases the Defense of all allied fighters. Combat only.</summary>
+        public const string ProtectionPotion2 = "protection_potion_2";
+        /// <summary>Zombie Protection Potion III. Temporarily increases the Defense of all allied fighters. Combat only.</summary>
+        public const string ProtectionPotion3 = "protection_potion_3";
         public const string PseudoBlood = "pseudo_blood";
         public const string PseudoBones = "pseudo_bones";
         public const string PseudoBrain = "pseudo_brain";
@@ -1147,6 +1159,8 @@ public static partial class TimbnGameIds
         public const string Tower2Pre = "tower_2_pre";
         /// <summary>Archer Tower III</summary>
         public const string Tower3Pre = "tower_3_pre";
+        /// <summary>Archer Tower IV</summary>
+        public const string Tower4Pre = "tower_4_pre";
         /// <summary>Town Gratitude. Gives 5. Use it wisely.</summary>
         public const string TownGratitude = "town_gratitude";
         public const string TownHappiness = "town_happiness";

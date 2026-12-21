@@ -7,15 +7,8 @@ sections:
   - title: Priest Perk Rounding
     text: The Priest perk no longer rounds faith down at some parishioner counts.
 
-  - title: Stuck Supply Zombies
-    text: A Zombie Supplier with nowhere to put its item walks back to its station and shows the no storage icon until there is room.
-
   - title: Zombies Stuck Swinging
     text: Lumberjack, miner, clay and sand zombies no longer swing forever after their stand is dismantled, even in older saves.
-
-  - title: Conveyor Loop Crash
-    text: Conveyor belts in certain loops no longer crash the game. A notice appears when a loop like that is found, with yellow arrows tracing it and a red square on the belt to remove.
-    image: images/conveyor-loop.jpg
 
   - title: Choir and Organ Built Too Early
     fixed:

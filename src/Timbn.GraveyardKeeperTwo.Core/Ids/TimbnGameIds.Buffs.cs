@@ -19,13 +19,13 @@ public static partial class TimbnGameIds
         public const string Berserk3 = "buff_berserk_3";
         /// <summary>Steady hand. Autopsy is easier.</summary>
         public const string Cleancut = "buff_cleancut";
-        /// <summary>God's fury. You combatants inflict more damage during battles.</summary>
+        /// <summary>God's fury. Your allied troops deal more damage during battles.</summary>
         public const string Combat = "buff_combat";
-        /// <summary>God's fury. You combatants inflict more damage during battles.</summary>
+        /// <summary>God's fury. Your allied troops deal more damage during battles.</summary>
         public const string Combat1 = "buff_combat_1";
-        /// <summary>God's fury. You combatants inflict more damage during battles.</summary>
+        /// <summary>God's fury. Your allied troops deal more damage during battles.</summary>
         public const string Combat2 = "buff_combat_2";
-        /// <summary>God's fury. You combatants inflict more damage during battles.</summary>
+        /// <summary>God's fury. Your allied troops deal more damage during battles.</summary>
         public const string Combat3 = "buff_combat_3";
         /// <summary>God of offer. You get more and from town orders.</summary>
         public const string Consumption1 = "buff_consumption_1";

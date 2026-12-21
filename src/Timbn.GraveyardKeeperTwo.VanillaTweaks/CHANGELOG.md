@@ -1,5 +1,11 @@
 # Changelog
 
+## next-minor-release
+
+- Works on game version 1.014.3.
+- Removed the conveyor loop crash fix and its loop markers, since the game no longer crashes on those loops.
+- Removed the stuck Zombie Supplier fix, since the game now shows its own bubble when a zombie has no storage space.
+
 ## 1.14.1
 
 - Works on game version 1.013.4.
