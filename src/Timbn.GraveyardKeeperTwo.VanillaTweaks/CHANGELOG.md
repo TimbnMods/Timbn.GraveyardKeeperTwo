@@ -1,6 +1,6 @@
 # Changelog
 
-## next-minor-release
+## 1.15.0
 
 - Works on game version 1.014.3.
 - Removed the conveyor loop crash fix and its loop markers, since the game no longer crashes on those loops.
