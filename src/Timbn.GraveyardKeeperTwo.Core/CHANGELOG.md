@@ -1,6 +1,6 @@
 # Changelog
 
-## next-patch-release
+## 2.4.2
 
 - Works on game version 1.014.4.
 
